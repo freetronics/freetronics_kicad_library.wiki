@@ -22,7 +22,7 @@ These steps explain how to include the Freetronics Kicad library git repository 
 
 Using the command line, navigate to your project repository's top-level directory then execute a command like this:
 
-    git submodule add git@github.com:/freetronics/freetronics_kicad_library library
+    git submodule add https://github.com/freetronics/freetronics_kicad_library.git library
 
 This tells git to check out the Freetronics KiCad library repository as a "submodule" of your current repository, in the directory `library`. If you want a more specific name then you could call this `ftlibrary` or any other name.
 
